@@ -83,7 +83,7 @@ body {
     min-height: calc(100vh - 72px);
     display: grid;
     grid-template-columns: 1.1fr 0.9fr;
-    gap: 60px; /* 60 */
+    gap: 600px; /* 60 */
     align-items: center;
 }
 
