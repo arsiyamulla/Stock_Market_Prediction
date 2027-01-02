@@ -83,14 +83,14 @@ body {
     min-height: calc(100vh - 72px);
     display: grid;
     grid-template-columns: 1.1fr 0.9fr;
-    gap: 60px; /* 60 */
+    gap: 600px; /* 60 */
     align-items: center;
 }
 
 .hero-tag {
     display: inline-block;
     background: rgba(15, 75, 204, 0.12);
-    color: #225dda;
+    color: #0e47c2;
     padding: 8px 16px;
     border-radius: 999px;
     font-size: 13px;
